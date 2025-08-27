@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loyalty Program - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Welcome to Your Dashboard</h1>
+
+    <!-- User Info -->
+    <div class="user-info">
+      <h2>Hello, <span id="user-name"></span>!</h2>
+      <p>Points Balance: <strong id="user-points"></strong></p>
+      <p>Member Tier: <strong id="user-tier"></strong></p>
+    </div>
+
+    <!-- Rewards Section -->
+    <div>
+      <h2>Available Rewards</h2>
+      <div id="rewards-container">
+        <!-- Rewards will be loaded here by JavaScript -->
+      </div>
+    </div>
+
+    <button id="logout-btn" style="margin-top: 2rem; background: #e53e3e;">Logout</button>
+  </div>
+
+  <script type="module" src="js/api.js"></script>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+
+</html>
